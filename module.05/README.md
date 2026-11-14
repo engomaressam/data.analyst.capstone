@@ -25,7 +25,6 @@ module.05/
 ├── create_html_dashboard.py      # HTML dashboard combiner
 ├── README.md                     # This file
 ├── QUIZ_ANSWERS_MODULE05.md      # Quiz answers and explanations
-├── MODULE_05_COMPLETE.md         # Completion summary
 └── outputs/                      # Generated dashboards
     ├── dashboard_1_current_tech.html
     ├── dashboard_1_current_tech.png

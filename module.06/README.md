@@ -24,8 +24,6 @@ module.06/
 ├── chart_generator.py                  # Creates all required charts
 ├── create_html_presentation.py         # HTML version
 ├── README.md                           # This file
-├── GRADING_CHECKLIST.md               # All 19 criteria
-├── MODULE_06_COMPLETE.md              # Completion summary
 └── outputs/
     ├── DataAnalystPresentation.pdf    # FINAL SUBMISSION
     ├── DataAnalystPresentation.html   # HTML version
@@ -128,7 +126,6 @@ This creates an interactive web version at `outputs/DataAnalystPresentation.html
 - Coherent narrative flow (1 pt)
 - Real-world context and implications (1 pt)
 
-**See `GRADING_CHECKLIST.md` for complete details**
 
 ---
 

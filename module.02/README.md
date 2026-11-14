@@ -249,7 +249,6 @@ pip install pandas matplotlib seaborn
 ## Next Steps
 
 After completing Module 02:
-1. Review the MODULE_02_COMPLETE.md for full summary
 2. Proceed to Labs 9, 10, and 11 (Module 02 continuation)
 3. Practice with your own datasets
 4. Explore advanced imputation techniques

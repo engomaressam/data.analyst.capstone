@@ -33,7 +33,6 @@ This capstone project demonstrates comprehensive data analyst skills through end
 
 **Key Files**:
 - `M1ExploreDataSet-lab_V2.ipynb`
-- `MODULE_01_COMPLETE.md`
 - `QUIZ_ANSWERS.md`
 
 ---
@@ -56,7 +55,6 @@ This capstone project demonstrates comprehensive data analyst skills through end
 
 **Key Files**:
 - `M2DataWrangling-lab-v2.ipynb`
-- `MODULE_02_COMPLETE.md`
 - `QUIZ_ANSWERS_MODULE02.md`
 
 **Techniques Applied**:
@@ -87,9 +85,7 @@ This capstone project demonstrates comprehensive data analyst skills through end
 
 **Key Files**:
 - `M3ExploratoryDataAnalysis-lab_V2.ipynb`
-- `MODULE_03_COMPLETE.md`
 - `QUIZ_ANSWERS_MODULE03.md`
-- `FINAL_SUMMARY.txt`
 
 **Key Insights**:
 - Compensation patterns by experience and location
@@ -120,7 +116,6 @@ This capstone project demonstrates comprehensive data analyst skills through end
 - `Lab 16 - Scatter Plot-v1.ipynb` (Scatter Plots)
 - `Lab 17 - Bubble Plots-v1.ipynb` (Bubble Plots)
 - `Lab  - Data Visualization-v1.ipynb` (Comprehensive)
-- `MODULE_04_PART1_COMPLETE.md`
 - `QUIZ_ANSWERS_MODULE04.md`
 
 **Visualization Types**:
