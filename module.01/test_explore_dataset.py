@@ -15,36 +15,36 @@ def test_explore_dataset():
     try:
         file_path = "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/VYPrOu0Vs3I0hKLLjiPGrA/survey-data-with-duplicate.csv"
         df = pd.read_csv(file_path)
-        print("✓ Dataset loaded successfully")
+        print("Dataset loaded successfully")
     except Exception as e:
-        print(f"✗ Error loading dataset: {e}")
+        print(f"Error loading dataset: {e}")
         return False
     
     # Display first 5 rows
     print("\n2. Displaying first 5 rows...")
     try:
         print(df.head(5))
-        print("✓ First 5 rows displayed")
+        print("First 5 rows displayed")
     except Exception as e:
-        print(f"✗ Error displaying rows: {e}")
+        print(f"Error displaying rows: {e}")
         return False
     
     # Print number of rows
     print("\n3. Counting rows...")
     try:
         num_rows = len(df)
-        print(f"✓ Number of rows: {num_rows}")
+        print(f"Number of rows: {num_rows}")
     except Exception as e:
-        print(f"✗ Error counting rows: {e}")
+        print(f"Error counting rows: {e}")
         return False
     
     # Print number of columns
     print("\n4. Counting columns...")
     try:
         num_cols = len(df.columns)
-        print(f"✓ Number of columns: {num_cols}")
+        print(f"Number of columns: {num_cols}")
     except Exception as e:
-        print(f"✗ Error counting columns: {e}")
+        print(f"Error counting columns: {e}")
         return False
     
     # Print data types
@@ -52,9 +52,9 @@ def test_explore_dataset():
     try:
         print("\nData types:")
         print(df.dtypes)
-        print("✓ Data types identified")
+        print("Data types identified")
     except Exception as e:
-        print(f"✗ Error identifying data types: {e}")
+        print(f"Error identifying data types: {e}")
         return False
     
     # Calculate mean age
@@ -74,22 +74,22 @@ def test_explore_dataset():
         }
         df['Age_numeric'] = df['Age'].map(age_map)
         mean_age = df['Age_numeric'].mean()
-        print(f"✓ Mean age of survey participants: {mean_age:.1f}")
+        print(f"Mean age of survey participants: {mean_age:.1f}")
     except Exception as e:
-        print(f"✗ Error calculating mean age: {e}")
+        print(f"Error calculating mean age: {e}")
         return False
     
     # Count unique countries
     print("\n7. Counting unique countries...")
     try:
         unique_countries = df['Country'].nunique()
-        print(f"✓ Number of unique countries: {unique_countries}")
+        print(f"Number of unique countries: {unique_countries}")
     except Exception as e:
-        print(f"✗ Error counting unique countries: {e}")
+        print(f"Error counting unique countries: {e}")
         return False
     
     print("\n" + "=" * 60)
-    print("✓ ALL TESTS PASSED - Explore Dataset Lab Complete!")
+    print("ALL TESTS PASSED - Explore Dataset Lab Complete!")
     print("=" * 60)
     print(f"\nKEY FINDINGS:")
     print(f"  - Total rows: {num_rows}")

@@ -72,7 +72,7 @@ def create_languages_current_chart(df):
     
     fig.write_image(f'{OUTPUT_DIR}languages_current.png', width=1000, height=600)
     fig.write_html(f'{OUTPUT_DIR}languages_current.html')
-    print("  ✓ Saved: languages_current.png")
+    print("  Saved: languages_current.png")
 
 def create_languages_future_chart(df):
     """Slide 7: Top 10 Programming Languages - Future Trends"""
@@ -109,7 +109,7 @@ def create_languages_future_chart(df):
     
     fig.write_image(f'{OUTPUT_DIR}languages_future.png', width=1000, height=600)
     fig.write_html(f'{OUTPUT_DIR}languages_future.html')
-    print("  ✓ Saved: languages_future.png")
+    print("  Saved: languages_future.png")
 
 def create_databases_current_chart(df):
     """Slide 8: Top 10 Databases - Current Usage"""
@@ -145,7 +145,7 @@ def create_databases_current_chart(df):
     
     fig.write_image(f'{OUTPUT_DIR}databases_current.png', width=1000, height=600)
     fig.write_html(f'{OUTPUT_DIR}databases_current.html')
-    print("  ✓ Saved: databases_current.png")
+    print("  Saved: databases_current.png")
 
 def create_databases_future_chart(df):
     """Slide 9: Top 10 Databases - Future Demand"""
@@ -181,7 +181,7 @@ def create_databases_future_chart(df):
     
     fig.write_image(f'{OUTPUT_DIR}databases_future.png', width=1000, height=600)
     fig.write_html(f'{OUTPUT_DIR}databases_future.html')
-    print("  ✓ Saved: databases_future.png")
+    print("  Saved: databases_future.png")
 
 def create_job_postings_chart():
     """Slide 10: Job Postings Analysis"""
@@ -221,7 +221,7 @@ def create_job_postings_chart():
     
     fig.write_image(f'{OUTPUT_DIR}job_postings.png', width=1000, height=600)
     fig.write_html(f'{OUTPUT_DIR}job_postings.html')
-    print("  ✓ Saved: job_postings.png")
+    print("  Saved: job_postings.png")
 
 def create_all_charts():
     """Generate all required charts for the presentation"""
@@ -232,7 +232,7 @@ def create_all_charts():
     try:
         # Check if data file exists
         if not os.path.exists(DATA_FILE):
-            print(f"\n⚠️  Warning: Data file not found: {DATA_FILE}")
+            print(f"\n Warning: Data file not found: {DATA_FILE}")
             print("Creating sample charts with placeholder data...")
             create_job_postings_chart()
             print("\nTo generate real charts:")
@@ -243,7 +243,7 @@ def create_all_charts():
         # Load data
         print(f"\nLoading data from {DATA_FILE}...")
         df = pd.read_csv(DATA_FILE)
-        print(f"  ✓ Loaded: {len(df)} records")
+        print(f"  Loaded: {len(df)} records")
         
         # Generate all charts
         create_languages_current_chart(df)
@@ -253,7 +253,7 @@ def create_all_charts():
         create_job_postings_chart()
         
         print("\n" + "="*70)
-        print("✅ ALL CHARTS GENERATED SUCCESSFULLY")
+        print("ALL CHARTS GENERATED SUCCESSFULLY")
         print("="*70)
         print(f"\nOutput directory: {os.path.abspath(OUTPUT_DIR)}")
         print("\nGenerated files:")
@@ -264,7 +264,7 @@ def create_all_charts():
         print("  • job_postings.png & .html")
         
     except Exception as e:
-        print(f"\n❌ Error: {e}")
+        print(f"\nError: {e}")
         print("Creating sample charts...")
         create_job_postings_chart()
 

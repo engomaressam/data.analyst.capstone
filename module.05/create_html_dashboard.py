@@ -207,7 +207,7 @@ def create_html_dashboard():
 <body>
     <div class="container">
         <header>
-            <h1>📊 Data Analyst Capstone Dashboard</h1>
+            <h1>Data Analyst Capstone Dashboard</h1>
             <p>Stack Overflow Developer Survey Analysis - Module 05</p>
             <div class="author-info">
                 <p><strong>Author:</strong> Diaa | <strong>Date:</strong> October 2025</p>
@@ -276,7 +276,7 @@ def create_html_dashboard():
         </div>
         
         <footer>
-            <p>Created with ❤️ using Python | 
+            <p>Created with using Python | 
             <a href="https://github.com/engomaressam/data.analyst.capstone" target="_blank">View on GitHub</a></p>
             <p style="margin-top: 10px; opacity: 0.8;">Module 05: Dashboard Creation - Data Analyst Professional Certificate</p>
         </footer>
@@ -307,7 +307,7 @@ def create_html_dashboard():
         f.write(html_content)
     
     print("="*60)
-    print(f"✅ INTERACTIVE HTML DASHBOARD CREATED")
+    print(f"INTERACTIVE HTML DASHBOARD CREATED")
     print("="*60)
     print(f"Output: {os.path.abspath(HTML_OUTPUT)}")
     print("\nTo view: Open the file in your web browser")

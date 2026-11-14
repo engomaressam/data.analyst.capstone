@@ -562,22 +562,22 @@ def generate_final_presentation():
     # Build presentation following template structure
     print("\nCreating slides...")
     
-    print("  ✓ Slide 1: Title (2 points)")
+    print("  Slide 1: Title (2 points)")
     create_title_slide(elements, styles)
     
-    print("  ✓ Slide 2: Outline (2 points)")
+    print("  Slide 2: Outline (2 points)")
     create_outline_slide(elements, styles)
     
-    print("  ✓ Slide 3: Executive Summary (3 points)")
+    print("  Slide 3: Executive Summary (3 points)")
     create_executive_summary_slide(elements, styles)
     
-    print("  ✓ Slide 4: Introduction (3 points)")
+    print("  Slide 4: Introduction (3 points)")
     create_introduction_slide(elements, styles)
     
-    print("  ✓ Slide 5: Methodology (3 points)")
+    print("  Slide 5: Methodology (3 points)")
     create_methodology_slide(elements, styles)
     
-    print("  ✓ Slides 6-17: Results, Dashboards, Findings, Conclusion")
+    print("  Slides 6-17: Results, Dashboards, Findings, Conclusion")
     # Section divider for Results
     create_section_divider(elements, styles, "Results & Analysis", "Data-Driven Insights")
     
@@ -645,10 +645,10 @@ def generate_final_presentation():
         "Significant results and broader business implications"
     )
     
-    print("  ✓ Slide 17: Conclusion (3 points)")
+    print("  Slide 17: Conclusion (3 points)")
     create_conclusion_slide(elements, styles)
     
-    print("  ✓ Slide 18: Appendix (1 point)")
+    print("  Slide 18: Appendix (1 point)")
     create_appendix_slide(elements, styles)
     
     # Build PDF
@@ -656,17 +656,17 @@ def generate_final_presentation():
     doc.build(elements)
     
     print("="*70)
-    print(f"✅ FINAL PRESENTATION CREATED: {PDF_OUTPUT}")
+    print(f"FINAL PRESENTATION CREATED: {PDF_OUTPUT}")
     print("="*70)
     print("\nGrading Criteria Coverage:")
-    print("  ✓ Submission Format (5 points): PDF titled correctly, title slide, outline")
-    print("  ✓ Content Completion (30 points): All required slides with proper content")
-    print("  ✓ Overall Analysis (8 points): Findings, conclusion, innovation, appendix")
-    print("  ✓ Other Elements (6 points): Creative elements, cross-referencing, storytelling, real-world context")
+    print("  Submission Format (5 points): PDF titled correctly, title slide, outline")
+    print("  Content Completion (30 points): All required slides with proper content")
+    print("  Overall Analysis (8 points): Findings, conclusion, innovation, appendix")
+    print("  Other Elements (6 points): Creative elements, cross-referencing, storytelling, real-world context")
     print("\n  TOTAL: 50/50 points criteria addressed")
 
 if __name__ == "__main__":
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     generate_final_presentation()
-    print(f"\n📄 Output: {os.path.abspath(PDF_OUTPUT)}")
+    print(f"\nOutput: {os.path.abspath(PDF_OUTPUT)}")
     print("\nNext: Run chart_generator.py to create all required visualizations")

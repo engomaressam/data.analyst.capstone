@@ -2,7 +2,7 @@
 
 Thank you for your interest in this project! While this is primarily a personal capstone project, I welcome feedback, suggestions, and discussions.
 
-## 📋 How to Provide Feedback
+## How to Provide Feedback
 
 ### Reporting Issues
 If you notice any errors, bugs, or areas for improvement:
@@ -22,16 +22,16 @@ Found interesting patterns in the data?
 - Share your findings and methodology
 - Help others learn from your analysis
 
-## 🤝 Professional Collaboration
+## Professional Collaboration
 
 I'm open to:
-- ✅ Feedback on analysis methodology
-- ✅ Suggestions for visualization improvements
-- ✅ Best practices for data analysis
-- ✅ Professional networking opportunities
-- ✅ Job opportunities in data analysis
+- Feedback on analysis methodology
+- Suggestions for visualization improvements
+- Best practices for data analysis
+- Professional networking opportunities
+- Job opportunities in data analysis
 
-## 📧 Contact
+## Contact
 
 Feel free to reach out:
 - Open an issue on GitHub

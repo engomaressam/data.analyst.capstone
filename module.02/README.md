@@ -3,7 +3,7 @@
 ## Overview
 Data wrangling involves cleaning and preparing datasets for analysis. This module covers duplicate removal, missing value analysis, and data normalization using the Stack Overflow Developer Survey dataset.
 
-## 📁 Notebooks
+## Notebooks
 
 ### 1. Finding Duplicates Lab
 **File**: `Hands-on Lab Finding Duplicates_v2.ipynb`
@@ -50,7 +50,7 @@ Data wrangling involves cleaning and preparing datasets for analysis. This modul
 - Impute Employment column with mode value
 - Visualize distributions after imputation
 
-## 📊 Datasets
+## Datasets
 
 ### Primary Dataset
 - **URL**: `https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/VYPrOu0Vs3I0hKLLjiPGrA/survey-data-with-duplicate.csv`
@@ -63,14 +63,14 @@ Data wrangling involves cleaning and preparing datasets for analysis. This modul
 - **Rows**: 65,437 (duplicates removed)
 - **Columns**: 114
 
-## 🛠️ Installation
+## Installation
 
 ```powershell
 # Install required libraries
 pip install pandas matplotlib seaborn jupyter
 ```
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Option 1: Run Tests
 ```powershell
@@ -92,7 +92,7 @@ jupyter notebook
 # 3. Hands-on Lab 8 Finding Missing Values.ipynb
 ```
 
-## 📈 Expected Results
+## Expected Results
 
 ### Finding Duplicates
 - **Duplicates Found**: 20 rows
@@ -112,7 +112,7 @@ jupyter notebook
 - **Employment Missing**: 0 (complete data)
 - **Visualizations**: Heatmap + distribution charts
 
-## 🎯 Learning Objectives
+## Learning Objectives
 
 After completing this module, you will be able to:
 
@@ -127,36 +127,36 @@ After completing this module, you will be able to:
 9. Document data wrangling processes
 10. Validate data cleaning results
 
-## 📝 Checklist Completion
+## Checklist Completion
 
 ### Finding Duplicates (6 items)
-- ✅ Identified columns with same values
-- ✅ Loaded data into DataFrame
-- ✅ Counted duplicate rows
-- ✅ Identified critical columns
-- ✅ Visualized duplicates
-- ✅ Downloaded dataset
+- Identified columns with same values
+- Loaded data into DataFrame
+- Counted duplicate rows
+- Identified critical columns
+- Visualized duplicates
+- Downloaded dataset
 
 ### Removing Duplicates (5 items)
-- ✅ Identified critical columns
-- ✅ Loaded dataset
-- ✅ Removed duplicates
-- ✅ Identified missing values
-- ✅ Normalized compensation
+- Identified critical columns
+- Loaded dataset
+- Removed duplicates
+- Identified missing values
+- Normalized compensation
 
 ### Finding Missing Values (8 items)
-- ✅ Identified duplicate rows
-- ✅ Verified duplicates
-- ✅ Removed duplicates
-- ✅ Identified missing values
-- ✅ Found missing in specific column
-- ✅ Imputed missing values
-- ✅ Created new column
-- ✅ Visualized distribution
+- Identified duplicate rows
+- Verified duplicates
+- Removed duplicates
+- Identified missing values
+- Found missing in specific column
+- Imputed missing values
+- Created new column
+- Visualized distribution
 
-**Total: 19/19 Complete** ✅
+**Total: 19/19 Complete**
 
-## 🔍 Key Concepts
+## Key Concepts
 
 ### Duplicate Handling
 - **Exact Duplicates**: Identical rows across all columns
@@ -182,7 +182,7 @@ After completing this module, you will be able to:
 - **Unit Normalization**: Scale to unit length
 - **Custom Normalization**: ConvertedCompYearly
 
-## 📚 Functions Reference
+## Functions Reference
 
 ### Pandas Functions Used
 ```python
@@ -210,7 +210,7 @@ plt.bar(), plt.pie()               # Charts
 sns.heatmap()                      # Heatmap
 ```
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Issue: "File not found" error
 **Solution**: Ensure you're connected to the internet. The datasets are loaded from URLs.
@@ -230,7 +230,7 @@ pip install pandas matplotlib seaborn
 ### Issue: FutureWarning about fillna
 **Solution**: This is a pandas warning about future behavior. Your code will still work correctly.
 
-## 💡 Tips for Success
+## Tips for Success
 
 1. **Run cells in order**: Notebooks build on previous cells
 2. **Check data types**: Use `df.info()` to understand your data
@@ -239,14 +239,14 @@ pip install pandas matplotlib seaborn
 5. **Validate results**: Always verify your cleaning worked
 6. **Save intermediate results**: Keep backups of cleaned data
 
-## 📖 Additional Resources
+## Additional Resources
 
 - [Pandas Documentation](https://pandas.pydata.org/docs/)
 - [Matplotlib Gallery](https://matplotlib.org/stable/gallery/index.html)
 - [Seaborn Tutorial](https://seaborn.pydata.org/tutorial.html)
 - [Stack Overflow Survey](https://insights.stackoverflow.com/survey)
 
-## 🎓 Next Steps
+## Next Steps
 
 After completing Module 02:
 1. Review the MODULE_02_COMPLETE.md for full summary
@@ -254,12 +254,12 @@ After completing Module 02:
 3. Practice with your own datasets
 4. Explore advanced imputation techniques
 
-## ✅ Status
+## Status
 
 **Module 02 (Labs 6-8): COMPLETE**
-- All notebooks filled in ✅
-- All tests passing ✅
-- Ready for submission ✅
+- All notebooks filled in
+- All tests passing
+- Ready for submission
 
 ---
 

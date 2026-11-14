@@ -20,13 +20,13 @@ def test_web_scraping_review():
         
         # Count links
         links = soup.find_all('a')
-        print(f"✓ Found {len(links)} links on IBM website")
+        print(f"Found {len(links)} links on IBM website")
         
         # Count images
         images = soup.find_all('img')
-        print(f"✓ Found {len(images)} images on IBM website")
+        print(f"Found {len(images)} images on IBM website")
     except Exception as e:
-        print(f"✗ Error scraping IBM website: {e}")
+        print(f"Error scraping IBM website: {e}")
         print("  (This may fail if there are connectivity issues)")
     
     # Test 2: Scrape HTML table
@@ -49,13 +49,13 @@ def test_web_scraping_review():
                 if i < 5:  # Print first 5
                     print(f"  {color_name} ---> {color_code}")
         
-        print(f"\n✓ Successfully scraped {colors_scraped} color codes")
+        print(f"\nSuccessfully scraped {colors_scraped} color codes")
     except Exception as e:
-        print(f"✗ Error scraping color table: {e}")
+        print(f"Error scraping color table: {e}")
         return False
     
     print("\n" + "=" * 60)
-    print("✓ ALL TESTS PASSED - Web Scraping Review Lab Complete!")
+    print("ALL TESTS PASSED - Web Scraping Review Lab Complete!")
     print("=" * 60)
     return True
 

@@ -3,7 +3,7 @@
 ## Overview
 Exploratory Data Analysis (EDA) is the critical process of examining datasets to discover patterns, spot anomalies, test hypotheses, and check assumptions through statistical summaries and graphical representations. This module covers comprehensive EDA techniques for the Stack Overflow Developer Survey dataset.
 
-## 📁 Notebooks
+## Notebooks
 
 ### 1. Hands-on Lab Exploratory Data Analysis
 **File**: `Hands-on Lab Exploratory Data Analysis.ipynb`
@@ -73,22 +73,22 @@ Exploratory Data Analysis (EDA) is the critical process of examining datasets to
 - Scatter plot analysis
 - Country-wise comparison
 
-## 🎯 Learning Objectives
+## Learning Objectives
 
 After completing this module, you will be able to:
 
-1. ✅ Perform comprehensive exploratory data analysis
-2. ✅ Identify and handle missing values effectively
-3. ✅ Detect and remove outliers using statistical methods
-4. ✅ Calculate and interpret correlations
-5. ✅ Create effective visualizations for data insights
-6. ✅ Analyze distributions with multiple techniques
-7. ✅ Perform cross-tabulation analysis
-8. ✅ Transform and aggregate data appropriately
-9. ✅ Draw meaningful insights from statistical analysis
-10. ✅ Document findings clearly
+1. Perform comprehensive exploratory data analysis
+2. Identify and handle missing values effectively
+3. Detect and remove outliers using statistical methods
+4. Calculate and interpret correlations
+5. Create effective visualizations for data insights
+6. Analyze distributions with multiple techniques
+7. Perform cross-tabulation analysis
+8. Transform and aggregate data appropriately
+9. Draw meaningful insights from statistical analysis
+10. Document findings clearly
 
-## 📊 Dataset
+## Dataset
 
 **Source**: Stack Overflow Developer Survey 2024  
 **URL**: `https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/n01PQ9pSmiRX6520flujwQ/survey-data.csv`  
@@ -106,14 +106,14 @@ After completing this module, you will be able to:
 - **Country**: Respondent country
 - **LanguageHaveWorkedWith**: Programming languages used
 
-## 🛠️ Installation
+## Installation
 
 ```powershell
 # Install required libraries
 pip install pandas matplotlib seaborn jupyter
 ```
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Option 1: Run Jupyter Notebooks
 ```powershell
@@ -130,7 +130,7 @@ jupyter notebook
 ### Option 2: Quick Verification
 All notebooks are complete and ready to run. Just open them and execute all cells!
 
-## 📈 Expected Results
+## Expected Results
 
 ### Exploratory Data Analysis Lab
 - Missing values identified and handled
@@ -164,7 +164,7 @@ All notebooks are complete and ready to run. Just open them and execute all cell
 - Correlation heatmap created
 - Scatter plots generated
 
-## 📚 Key Concepts
+## Key Concepts
 
 ### Statistical Measures
 - **Mean**: Average value
@@ -190,7 +190,7 @@ All notebooks are complete and ready to run. Just open them and execute all cell
   - Outliers: |z| > 3
 - **Box Plot**: Visual identification
 
-## 💡 EDA Best Practices
+## EDA Best Practices
 
 ### 1. Data Understanding
 - Always start with `df.info()` and `df.describe()`
@@ -223,7 +223,7 @@ All notebooks are complete and ready to run. Just open them and execute all cell
 - Verify with scatter plots
 - Consider non-linear relationships
 
-## 🔍 Functions Reference
+## Functions Reference
 
 ### Pandas Functions
 ```python
@@ -266,7 +266,7 @@ sns.heatmap()             # Heatmap
 sns.scatterplot()         # Scatter plot
 ```
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Issue: "FileNotFoundError"
 **Solution**: Ensure internet connection for loading data from URL.
@@ -286,19 +286,19 @@ pip install pandas matplotlib seaborn
 df_filtered = df[df['col'] > value].copy()
 ```
 
-## 📊 Checklist Summary
+## Checklist Summary
 
 **Total Checklist Items**: 39
 
-### Exploratory Data Analysis (11 items) ✅
-### Analyzing Data Distribution (7 items) ✅
-### Handling Outliers (7 items) ✅
-### Correlation Analysis (6 items) ✅
-### Advanced Analysis (8 items) ✅
+### Exploratory Data Analysis (11 items)
+### Analyzing Data Distribution (7 items)
+### Handling Outliers (7 items)
+### Correlation Analysis (6 items)
+### Advanced Analysis (8 items)
 
-**All Complete!** ✅
+**All Complete!**
 
-## 🎓 Quiz Topics
+## Quiz Topics
 
 1. Missing value identification
 2. Categorical visualization
@@ -311,9 +311,9 @@ df_filtered = df[df['col'] > value].copy()
 9. Correlation interpretation
 10. Purpose of outlier removal
 
-**Quiz Score**: 10/10 ✅
+**Quiz Score**: 10/10
 
-## ✨ Key Insights from Analysis
+## Key Insights from Analysis
 
 ### Compensation
 - Median full-time salary: $65,000
@@ -336,7 +336,7 @@ df_filtered = df[df['col'] > value].copy()
 - Varies by country and employment type
 - Full-time employees show diverse preferences
 
-## 🎉 Module 03 Complete!
+## Module 03 Complete!
 
 All notebooks filled, all analyses performed, ready for submission!
 
@@ -345,5 +345,5 @@ All notebooks filled, all analyses performed, ready for submission!
 ---
 
 **Last Updated**: October 19, 2025  
-**Status**: Complete ✅  
+**Status**: Complete  
 **Notebooks**: 4/4

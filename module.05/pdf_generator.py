@@ -275,7 +275,7 @@ def generate_pdf_presentation():
     doc.build(elements)
     
     print("="*60)
-    print(f"✅ PDF PRESENTATION CREATED: {PDF_OUTPUT}")
+    print(f"PDF PRESENTATION CREATED: {PDF_OUTPUT}")
     print("="*60)
 
 if __name__ == "__main__":

@@ -1,4 +1,4 @@
-# 📊 Project Overview - Data Analyst Capstone
+# Project Overview - Data Analyst Capstone
 
 ## Executive Summary
 
@@ -6,7 +6,7 @@ This capstone project demonstrates comprehensive data analyst skills through end
 
 ---
 
-## 🎯 Project Goals
+## Project Goals
 
 1. **Demonstrate Technical Proficiency**: Showcase Python, Pandas, SQL, and visualization skills
 2. **Apply Best Practices**: Follow industry standards for data analysis workflows
@@ -15,9 +15,9 @@ This capstone project demonstrates comprehensive data analyst skills through end
 
 ---
 
-## 📊 Modules Breakdown
+## Modules Breakdown
 
-### Module 01: Data Collection & Exploration (✅ COMPLETE)
+### Module 01: Data Collection & Exploration (COMPLETE)
 **Duration**: ~2 hours  
 **Key Deliverables**:
 - Dataset exploration and schema understanding
@@ -38,7 +38,7 @@ This capstone project demonstrates comprehensive data analyst skills through end
 
 ---
 
-### Module 02: Data Wrangling (✅ COMPLETE)
+### Module 02: Data Wrangling (COMPLETE)
 **Duration**: ~3 hours  
 **Key Deliverables**:
 - Missing data handling (7+ techniques)
@@ -68,7 +68,7 @@ This capstone project demonstrates comprehensive data analyst skills through end
 
 ---
 
-### Module 03: Exploratory Data Analysis (✅ COMPLETE)
+### Module 03: Exploratory Data Analysis (COMPLETE)
 **Duration**: ~4 hours  
 **Key Deliverables**:
 - Statistical measures (mean, median, std, quartiles)
@@ -99,7 +99,7 @@ This capstone project demonstrates comprehensive data analyst skills through end
 
 ---
 
-### Module 04: Data Visualization (✅ COMPLETE)
+### Module 04: Data Visualization (COMPLETE)
 **Duration**: ~5 hours  
 **Key Deliverables**:
 - 25+ professional visualizations
@@ -131,7 +131,7 @@ This capstone project demonstrates comprehensive data analyst skills through end
 
 ---
 
-### Module 05: Dashboard Creation (⏳ UPCOMING)
+### Module 05: Dashboard Creation (UPCOMING)
 **Estimated Duration**: ~4 hours  
 **Planned Deliverables**:
 - Interactive dashboards
@@ -147,7 +147,7 @@ This capstone project demonstrates comprehensive data analyst skills through end
 
 ---
 
-## 🔑 Key Technical Skills
+## Key Technical Skills
 
 ### Programming & Libraries
 ```python
@@ -181,7 +181,7 @@ import sqlite3                # Database operations
 
 ---
 
-## 📈 Project Metrics
+## Project Metrics
 
 ### Code Statistics
 - **Total Notebooks**: 12+
@@ -204,7 +204,7 @@ import sqlite3                # Database operations
 
 ---
 
-## 💼 Professional Applications
+## Professional Applications
 
 ### Industry Use Cases
 This project demonstrates skills applicable to:
@@ -224,34 +224,34 @@ This project demonstrates skills applicable to:
 
 ---
 
-## 🎓 Learning Outcomes
+## Learning Outcomes
 
 ### Technical Competencies
-✅ Python programming for data analysis  
-✅ SQL database operations  
-✅ Statistical analysis and interpretation  
-✅ Data visualization best practices  
-✅ Data cleaning and preprocessing  
-✅ Exploratory data analysis  
-✅ Version control with Git  
+Python programming for data analysis  
+SQL database operations  
+Statistical analysis and interpretation  
+Data visualization best practices  
+Data cleaning and preprocessing  
+Exploratory data analysis  
+Version control with Git  
 
 ### Analytical Competencies
-✅ Critical thinking and problem-solving  
-✅ Pattern recognition  
-✅ Insight extraction  
-✅ Data-driven decision making  
-✅ Hypothesis formulation and testing  
+Critical thinking and problem-solving  
+Pattern recognition  
+Insight extraction  
+Data-driven decision making  
+Hypothesis formulation and testing  
 
 ### Professional Competencies
-✅ Project documentation  
-✅ Code organization  
-✅ Clear communication of findings  
-✅ Meeting deadlines  
-✅ Self-directed learning  
+Project documentation  
+Code organization  
+Clear communication of findings  
+Meeting deadlines  
+Self-directed learning  
 
 ---
 
-## 🚀 Future Enhancements
+## Future Enhancements
 
 ### Planned Improvements
 - [ ] Add interactive Plotly visualizations
@@ -270,7 +270,7 @@ This project demonstrates skills applicable to:
 
 ---
 
-## 📚 Resources & References
+## Resources & References
 
 ### Datasets
 - **Stack Overflow Developer Survey**: Annual developer survey data
@@ -289,46 +289,46 @@ This project demonstrates skills applicable to:
 
 ---
 
-## 🎯 Project Success Criteria
+## Project Success Criteria
 
 ### Technical Excellence
-✅ Clean, well-documented code  
-✅ Efficient data processing  
-✅ Accurate statistical analysis  
-✅ Professional visualizations  
-✅ Proper version control  
+Clean, well-documented code  
+Efficient data processing  
+Accurate statistical analysis  
+Professional visualizations  
+Proper version control  
 
 ### Analytical Depth
-✅ Comprehensive EDA  
-✅ Meaningful insights extracted  
-✅ Clear hypothesis testing  
-✅ Pattern identification  
-✅ Actionable recommendations  
+Comprehensive EDA  
+Meaningful insights extracted  
+Clear hypothesis testing  
+Pattern identification  
+Actionable recommendations  
 
 ### Professional Presentation
-✅ Portfolio-ready documentation  
-✅ Clear README and guides  
-✅ Organized repository structure  
-✅ Professional visualizations  
-✅ Employer-ready showcase  
+Portfolio-ready documentation  
+Clear README and guides  
+Organized repository structure  
+Professional visualizations  
+Employer-ready showcase  
 
 ---
 
-## 📞 Contact & Collaboration
+## Contact & Collaboration
 
 **Project Maintainer**: Diaa  
 **Role**: Data Analyst  
 **Status**: Open to opportunities
 
 **Connect**:
-- 💼 LinkedIn: [Add Your Profile]
-- 🌐 Portfolio: [Add Your Website]
-- 📧 Email: [Add Your Email]
-- 💻 GitHub: [Add Your Username]
+- LinkedIn: [Add Your Profile]
+- Portfolio: [Add Your Website]
+- Email: [Add Your Email]
+- GitHub: [Add Your Username]
 
 ---
 
-## ⭐ Project Highlights for Employers
+## Project Highlights for Employers
 
 ### Why This Project Stands Out
 
@@ -349,7 +349,7 @@ This project demonstrates skills applicable to:
 
 <div align="center">
 
-## 📊 Ready to Analyze Data. Ready to Deliver Insights. Ready to Add Value.
+## Ready to Analyze Data. Ready to Deliver Insights. Ready to Add Value.
 
 **Completed**: October 2025  
 **Status**: Portfolio-Ready  

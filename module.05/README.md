@@ -1,12 +1,12 @@
 # Module 05: Dashboard Creation
 
-## 📊 Creating Professional Dashboards with Python
+## Creating Professional Dashboards with Python
 
 This module demonstrates advanced dashboard creation using Python instead of traditional BI tools (Cognos/Looker). This approach showcases stronger programming skills and creates portfolio-ready deliverables.
 
 ---
 
-## 🎯 Learning Objectives
+## Learning Objectives
 
 - Create professional interactive dashboards using Plotly
 - Generate PDF presentations with ReportLab
@@ -16,7 +16,7 @@ This module demonstrates advanced dashboard creation using Python instead of tra
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 module.05/
@@ -39,7 +39,7 @@ module.05/
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -90,7 +90,7 @@ This creates:
 
 ---
 
-## 📊 Dashboard Specifications
+## Dashboard Specifications
 
 ### Dashboard 1: Current Technology Usage
 
@@ -148,7 +148,7 @@ This creates:
 
 ---
 
-## 💻 Code Highlights
+## Code Highlights
 
 ### Creating Interactive Charts
 
@@ -197,7 +197,7 @@ def get_top_n(series, n=10, split_char=';'):
 
 ---
 
-## 🎨 Design Principles
+## Design Principles
 
 ### Visual Design
 - **Color Schemes**: Professional, contrasting colors
@@ -206,11 +206,11 @@ def get_top_n(series, n=10, split_char=';'):
 - **Consistency**: Uniform styling across all dashboards
 
 ### Data Visualization Best Practices
-- ✅ Clear chart titles
-- ✅ Value labels for precision
-- ✅ Appropriate chart types for data
-- ✅ Consistent color coding
-- ✅ Interactive features (hover, zoom)
+- Clear chart titles
+- Value labels for precision
+- Appropriate chart types for data
+- Consistent color coding
+- Interactive features (hover, zoom)
 
 ### User Experience
 - **Responsive**: Works on different screen sizes
@@ -220,7 +220,7 @@ def get_top_n(series, n=10, split_char=';'):
 
 ---
 
-## 📈 Output Formats
+## Output Formats
 
 ### 1. Interactive HTML Dashboards
 - **Format**: Individual HTML files per dashboard
@@ -258,7 +258,7 @@ def get_top_n(series, n=10, split_char=';'):
 
 ---
 
-## 🎓 Skills Demonstrated
+## Skills Demonstrated
 
 ### Technical Skills
 - Python programming (Plotly, Pandas)
@@ -282,22 +282,22 @@ def get_top_n(series, n=10, split_char=';'):
 
 ---
 
-## 🔍 Comparison: Python vs. Traditional BI Tools
+## Comparison: Python vs. Traditional BI Tools
 
 | Feature | Our Python Approach | Cognos/Looker |
 |---------|---------------------|---------------|
-| **Customization** | ✅ Full control | ❌ Limited |
-| **Reproducibility** | ✅ Code-based | ❌ GUI-based |
-| **Portability** | ✅ Runs anywhere | ❌ Cloud/license needed |
-| **Version Control** | ✅ Git-friendly | ❌ Difficult |
-| **Automation** | ✅ Easy to automate | ❌ Manual process |
-| **Cost** | ✅ Free/open-source | ❌ Expensive licenses |
+| **Customization** | Full control | Limited |
+| **Reproducibility** | Code-based | GUI-based |
+| **Portability** | Runs anywhere | Cloud/license needed |
+| **Version Control** | Git-friendly | Difficult |
+| **Automation** | Easy to automate | Manual process |
+| **Cost** | Free/open-source | Expensive licenses |
 | **Learning Curve** | Medium | Easy |
-| **Portfolio Value** | ✅ Shows coding skills | ⚠️ Shows tool proficiency |
+| **Portfolio Value** | Shows coding skills | Shows tool proficiency |
 
 ---
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Issue: Kaleido not installing
 ```bash
@@ -324,7 +324,7 @@ ls ../data/survey_results_updated.csv
 
 ---
 
-## 📚 Resources
+## Resources
 
 ### Plotly Documentation
 - [Plotly Python](https://plotly.com/python/)
@@ -341,7 +341,7 @@ ls ../data/survey_results_updated.csv
 
 ---
 
-## 🎯 Next Steps
+## Next Steps
 
 ### For Job Applications
 1. Add generated dashboards to your portfolio website
@@ -359,7 +359,7 @@ ls ../data/survey_results_updated.csv
 
 ---
 
-## ✅ Checklist
+## Checklist
 
 **Setup:**
 - [ ] Install required packages
@@ -386,7 +386,7 @@ ls ../data/survey_results_updated.csv
 
 ---
 
-## 📞 Support
+## Support
 
 If you encounter issues:
 1. Check the troubleshooting section above
@@ -398,10 +398,10 @@ If you encounter issues:
 
 <div align="center">
 
-## 🎊 Ready to Impress Employers!
+## Ready to Impress Employers!
 
 **Module 05 demonstrates advanced Python skills beyond traditional BI tools.**
 
-Created with ❤️ using Python | October 2025
+Created with using Python | October 2025
 
 </div>

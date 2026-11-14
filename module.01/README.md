@@ -7,31 +7,31 @@ This module focuses on collecting job data using APIs to identify in-demand skil
 
 ### 1. PY0101EN-5 3_Requests_HTTP.ipynb
 **Purpose**: Learn HTTP requests fundamentals (GET and POST)
-**Status**: ✅ Complete - All code cells filled in
+**Status**: Complete - All code cells filled in
 
 **Covers Checklist Items 1-4:**
-- ✅ POST request to http://httpbin.org/post
-- ✅ URL comparison between GET and POST requests
-- ✅ Request body analysis
-- ✅ Form data viewing from POST request
+- POST request to http://httpbin.org/post
+- URL comparison between GET and POST requests
+- Request body analysis
+- Form data viewing from POST request
 
 ### 2. Jobs_API.ipynb
 **Purpose**: Flask server that provides the Jobs API
-**Status**: ✅ Complete - Ready to run
+**Status**: Complete - Ready to run
 
 **Covers Checklist Item 5:**
-- ✅ Jobs_API notebook ready to run
+- Jobs_API notebook ready to run
 
 ### 3. Collecting_Jobs_data_Using_API-Questions.ipynb
 **Purpose**: Main assignment - Collect job data from API
-**Status**: ✅ Complete - All functions implemented
+**Status**: Complete - All functions implemented
 
 **Covers Checklist Items 6-10:**
-- ✅ Function to find number of job postings for Python
-- ✅ Function to find job postings by location
-- ✅ Data collection and Excel export
-- ✅ Creates 'job-postings.xlsx' for location data
-- ✅ Creates 'github-job-postings.xlsx' for technology data
+- Function to find number of job postings for Python
+- Function to find job postings by location
+- Data collection and Excel export
+- Creates 'job-postings.xlsx' for location data
+- Creates 'github-job-postings.xlsx' for technology data
 
 ## How to Run the Project
 
@@ -65,9 +65,9 @@ pip install flask requests pandas openpyxl jupyter
 ## Expected Output
 
 After running all notebooks, you should have:
-- ✅ `example1.txt` - Downloaded text file
-- ✅ `job-postings.xlsx` - Job data by location
-- ✅ `github-job-postings.xlsx` - Job data by technology
+- `example1.txt` - Downloaded text file
+- `job-postings.xlsx` - Job data by location
+- `github-job-postings.xlsx` - Job data by technology
 
 ## Data Collected
 
@@ -96,16 +96,16 @@ After running all notebooks, you should have:
 
 ## Checklist Status
 
-1. ✅ POST request to http://httpbin.org/post using Python
-2. ✅ URL comparison between GET and POST requests
-3. ✅ Request bodies printed and analyzed
-4. ✅ Form data from POST request viewed
-5. ✅ Jobs_API notebook runs successfully
-6. ✅ All cells executed in Jobs_API notebook
-7. ✅ GitHub Jobs API called for Python technology
-8. ✅ Function written to find job postings by location
-9. ✅ Job posting data stored in Excel spreadsheet
-10. ✅ All technology data saved to 'github-job-postings.xlsx'
+1. POST request to http://httpbin.org/post using Python
+2. URL comparison between GET and POST requests
+3. Request bodies printed and analyzed
+4. Form data from POST request viewed
+5. Jobs_API notebook runs successfully
+6. All cells executed in Jobs_API notebook
+7. GitHub Jobs API called for Python technology
+8. Function written to find job postings by location
+9. Job posting data stored in Excel spreadsheet
+10. All technology data saved to 'github-job-postings.xlsx'
 
 ## Troubleshooting
 

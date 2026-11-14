@@ -25,14 +25,14 @@ def run_script(script_name, description):
             text=True,
             check=True
         )
-        print(f"✅ {description} completed successfully!")
+        print(f"{description} completed successfully!")
         return True
     except subprocess.CalledProcessError as e:
-        print(f"❌ Error running {script_name}")
+        print(f"Error running {script_name}")
         print(f"Error: {e}")
         return False
     except FileNotFoundError:
-        print(f"❌ Script not found: {script_name}")
+        print(f"Script not found: {script_name}")
         return False
 
 def main():
@@ -49,7 +49,7 @@ def main():
     
     # Check if we're in the right directory
     if not os.path.exists('dashboard_builder.py'):
-        print("\n❌ Error: Please run this script from the module.05 directory")
+        print("\nError: Please run this script from the module.05 directory")
         print("Usage: cd module.05 && python run_all.py")
         return
     
@@ -74,14 +74,14 @@ def main():
     print("="*70)
     
     for description, success in results:
-        status = "✅ SUCCESS" if success else "❌ FAILED"
+        status = "SUCCESS" if success else "FAILED"
         print(f"{status}: {description}")
     
     all_success = all(success for _, success in results)
     
     if all_success:
         print("\n" + "="*70)
-        print("🎉 ALL DASHBOARDS GENERATED SUCCESSFULLY!")
+        print("ALL DASHBOARDS GENERATED SUCCESSFULLY!")
         print("="*70)
         print("\nGenerated files in ./outputs/:")
         print("  • dashboard_1_current_tech.html")
@@ -97,7 +97,7 @@ def main():
         print("  • View Dashboard_Presentation.pdf for formal presentation")
         print("="*70)
     else:
-        print("\n❌ Some scripts failed. Check error messages above.")
+        print("\nSome scripts failed. Check error messages above.")
 
 if __name__ == "__main__":
     main()

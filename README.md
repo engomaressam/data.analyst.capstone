@@ -1,4 +1,4 @@
-# 📊 Data Analyst Professional Certificate - Capstone Project
+# Data Analyst Professional Certificate - Capstone Project
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange.svg)](https://jupyter.org/)
@@ -10,7 +10,7 @@
 
 ---
 
-## 👨‍💼 About This Project
+## About This Project
 
 This repository showcases a professional data analyst capstone project completed as part of the IBM Data Analyst Professional Certificate. The project demonstrates practical skills in:
 
@@ -23,7 +23,7 @@ This repository showcases a professional data analyst capstone project completed
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 data.analyst.capstone/
@@ -85,7 +85,7 @@ data.analyst.capstone/
 │   ├── MODULE_06_COMPLETE.md
 │   ├── QUICK_START.md
 │   └── outputs/        # Final deliverables
-│       ├── DataAnalystPresentation.pdf  ⭐ SUBMISSION FILE
+│       ├── DataAnalystPresentation.pdf  SUBMISSION FILE
 │       ├── DataAnalystPresentation.html
 │       └── charts/     # All required visualizations
 │
@@ -95,56 +95,56 @@ data.analyst.capstone/
 
 ---
 
-## 🎯 Learning Objectives & Skills Demonstrated
+## Learning Objectives & Skills Demonstrated
 
 ### Module 01: Data Collection & Dataset Exploration
-- ✅ Understanding dataset structure and schema
-- ✅ Identifying data types and missing values
-- ✅ Basic statistical analysis
-- ✅ Data profiling and quality assessment
+- Understanding dataset structure and schema
+- Identifying data types and missing values
+- Basic statistical analysis
+- Data profiling and quality assessment
 
 ### Module 02: Data Wrangling
-- ✅ Handling missing data (imputation, removal)
-- ✅ Data normalization and standardization
-- ✅ Duplicate detection and removal
-- ✅ Data type conversion
-- ✅ Feature engineering
+- Handling missing data (imputation, removal)
+- Data normalization and standardization
+- Duplicate detection and removal
+- Data type conversion
+- Feature engineering
 
 ### Module 03: Exploratory Data Analysis (EDA)
-- ✅ Statistical measures (mean, median, mode, std)
-- ✅ Distribution analysis
-- ✅ Correlation analysis
-- ✅ Outlier detection and handling
-- ✅ Pattern recognition
-- ✅ Hypothesis formulation
+- Statistical measures (mean, median, mode, std)
+- Distribution analysis
+- Correlation analysis
+- Outlier detection and handling
+- Pattern recognition
+- Hypothesis formulation
 
 ### Module 04: Data Visualization
-- ✅ **Distribution**: Histograms, Box Plots
-- ✅ **Relationships**: Scatter Plots, Bubble Plots
-- ✅ **Composition**: Pie Charts, Stacked Charts
-- ✅ **Comparison**: Line Charts, Bar Charts
-- ✅ Custom styling and formatting
-- ✅ Multi-subplot layouts
+- **Distribution**: Histograms, Box Plots
+- **Relationships**: Scatter Plots, Bubble Plots
+- **Composition**: Pie Charts, Stacked Charts
+- **Comparison**: Line Charts, Bar Charts
+- Custom styling and formatting
+- Multi-subplot layouts
 
 ### Module 05: Dashboard Creation
-- ✅ **Python Implementation**: Plotly dashboards (instead of Cognos/Looker)
-- ✅ **Interactive Visualizations**: HTML dashboards with hover tooltips
-- ✅ **Multiple Output Formats**: HTML, PNG, PDF
-- ✅ **Professional Presentations**: PDF generation with ReportLab
-- ✅ **Web Development**: Combined dashboard with CSS styling
-- ✅ **Advanced Programming**: Modular code, automation scripts
+- **Python Implementation**: Plotly dashboards (instead of Cognos/Looker)
+- **Interactive Visualizations**: HTML dashboards with hover tooltips
+- **Multiple Output Formats**: HTML, PNG, PDF
+- **Professional Presentations**: PDF generation with ReportLab
+- **Web Development**: Combined dashboard with CSS styling
+- **Advanced Programming**: Modular code, automation scripts
 
 ### Module 06: Final Presentation
-- ✅ **Professional Report Writing**: Following academic structure (textbook-based)
-- ✅ **Comprehensive Presentation**: 18-slide PDF covering all modules
-- ✅ **Data Storytelling**: Clear narrative from problem to solution
-- ✅ **Executive Communication**: Summary, findings, recommendations
-- ✅ **Multi-Format Delivery**: PDF for submission, HTML for web
-- ✅ **Grading Excellence**: All 19 criteria met (50/50 points possible)
+- **Professional Report Writing**: Following academic structure (textbook-based)
+- **Comprehensive Presentation**: 18-slide PDF covering all modules
+- **Data Storytelling**: Clear narrative from problem to solution
+- **Executive Communication**: Summary, findings, recommendations
+- **Multi-Format Delivery**: PDF for submission, HTML for web
+- **Grading Excellence**: All 19 criteria met (50/50 points possible)
 
 ---
 
-## 🛠️ Technologies & Tools
+## Technologies & Tools
 
 | Category | Tools |
 |----------|-------|
@@ -158,7 +158,7 @@ data.analyst.capstone/
 
 ---
 
-## 📊 Key Datasets
+## Key Datasets
 
 **Primary Dataset**: Stack Overflow Developer Survey
 - **Source**: Stack Overflow Annual Developer Survey
@@ -173,7 +173,7 @@ data.analyst.capstone/
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 ```bash
@@ -209,70 +209,70 @@ jupyter notebook
 
 ---
 
-## 📈 Key Insights & Findings
+## Key Insights & Findings
 
 ### Compensation Analysis
-- 📊 Median developer compensation: ~$65,000 globally
-- 📈 Compensation increases with experience (up to 15-20 years)
-- 🌍 Significant variation by country and region
-- 💼 Senior roles command 40-60% higher compensation
+- Median developer compensation: ~$65,000 globally
+- Compensation increases with experience (up to 15-20 years)
+- Significant variation by country and region
+- Senior roles command 40-60% higher compensation
 
 ### Job Satisfaction
-- 😊 Strong correlation between compensation and satisfaction
-- 🏠 Remote work preferences impact satisfaction
-- 📚 Continuous learning opportunities matter
-- ⚖️ Work-life balance is a key factor
+- Strong correlation between compensation and satisfaction
+- Remote work preferences impact satisfaction
+- Continuous learning opportunities matter
+- Work-life balance is a key factor
 
 ### Technology Trends
-- 💻 JavaScript, Python, SQL dominate programming languages
-- 🗄️ PostgreSQL, MySQL, MongoDB are top databases
-- ☁️ Cloud platforms increasingly adopted
-- 🔧 DevOps and full-stack roles in high demand
+- JavaScript, Python, SQL dominate programming languages
+- PostgreSQL, MySQL, MongoDB are top databases
+- Cloud platforms increasingly adopted
+- DevOps and full-stack roles in high demand
 
 ### Demographics
-- 👥 Majority of developers are 25-34 years old
-- 🎓 Bachelor's degree is most common education level
-- 🌐 United States, India, Germany lead in respondents
-- 📊 Growing diversity in tech workforce
+- Majority of developers are 25-34 years old
+- Bachelor's degree is most common education level
+- United States, India, Germany lead in respondents
+- Growing diversity in tech workforce
 
 ---
 
-## 📝 Project Highlights
+## Project Highlights
 
 ### Data Wrangling Excellence
-- ✅ Cleaned 10,000+ records
-- ✅ Handled 15+ types of missing data patterns
-- ✅ Normalized and standardized features
-- ✅ Created derived features for analysis
+- Cleaned 10,000+ records
+- Handled 15+ types of missing data patterns
+- Normalized and standardized features
+- Created derived features for analysis
 
 ### Statistical Rigor
-- ✅ Performed correlation analysis
-- ✅ Identified outliers using IQR method
-- ✅ Calculated distribution statistics
-- ✅ Tested hypotheses with data
+- Performed correlation analysis
+- Identified outliers using IQR method
+- Calculated distribution statistics
+- Tested hypotheses with data
 
 ### Visualization Mastery
-- ✅ Created 25+ professional visualizations
-- ✅ Used 8+ chart types appropriately
-- ✅ Customized styling for clarity
-- ✅ Told data stories visually
+- Created 25+ professional visualizations
+- Used 8+ chart types appropriately
+- Customized styling for clarity
+- Told data stories visually
 
 ---
 
-## 🎓 Certifications & Completion
+## Certifications & Completion
 
-- ✅ **Module 01**: Data Collection - **COMPLETE**
-- ✅ **Module 02**: Data Wrangling - **COMPLETE**
-- ✅ **Module 03**: Exploratory Data Analysis - **COMPLETE**
-- ✅ **Module 04**: Data Visualization - **COMPLETE**
-- ✅ **Module 05**: Dashboard Creation - **COMPLETE**
-- ✅ **Module 06**: Final Presentation - **COMPLETE**
+- **Module 01**: Data Collection - **COMPLETE**
+- **Module 02**: Data Wrangling - **COMPLETE**
+- **Module 03**: Exploratory Data Analysis - **COMPLETE**
+- **Module 04**: Data Visualization - **COMPLETE**
+- **Module 05**: Dashboard Creation - **COMPLETE**
+- **Module 06**: Final Presentation - **COMPLETE**
 
-**Overall Progress**: 🎉 **100% COMPLETE - ALL 6 MODULES FINISHED!** 🎉
+**Overall Progress**: **100% COMPLETE - ALL 6 MODULES FINISHED!**
 
 ---
 
-## 📚 Documentation
+## Documentation
 
 Each module contains comprehensive documentation:
 - **MODULE_XX_COMPLETE.md**: Summary of completed tasks
@@ -282,7 +282,7 @@ Each module contains comprehensive documentation:
 
 ---
 
-## 🤝 Skills for Employers
+## Skills for Employers
 
 This project demonstrates proficiency in:
 
@@ -310,23 +310,23 @@ This project demonstrates proficiency in:
 
 ---
 
-## 📧 Contact
+## Contact
 
 **Diaa** - Data Analyst
-- 💼 LinkedIn: [Your LinkedIn Profile]
-- 📧 Email: [Your Email]
-- 🌐 Portfolio: [Your Portfolio Website]
-- 💻 GitHub: [@YourUsername](https://github.com/YourUsername)
+- LinkedIn: [Your LinkedIn Profile]
+- Email: [Your Email]
+- Portfolio: [Your Portfolio Website]
+- GitHub: [@YourUsername](https://github.com/YourUsername)
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - **IBM Skills Network** - For providing the comprehensive data analyst curriculum
 - **Stack Overflow** - For the developer survey dataset
@@ -335,7 +335,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-## 📊 Project Statistics
+## Project Statistics
 
 ```
 Total Notebooks:      12+
@@ -345,7 +345,7 @@ Visualizations:       40+
 Dashboards:           3
 Final Presentation:   18 slides (PDF + HTML)
 Data Points:          10,000+
-Modules Completed:    6/6 ✅✅✅
+Modules Completed:    6/6
 Quiz Questions:       60+ (100% accuracy)
 Documentation Pages:  25+
 Output Formats:       Multiple (HTML, PNG, PDF)
@@ -354,27 +354,27 @@ Grading Criteria:     19/19 met (Module 06)
 
 ---
 
-## 🔄 Latest Updates
+## Latest Updates
 
 **October 2025**
-- ✅ **🎊 ENTIRE CAPSTONE PROJECT COMPLETE! 🎊**
-- ✅ **Module 06 FINISHED**: Final Presentation (18-slide PDF)
-- ✅ Generated `DataAnalystPresentation.pdf` - ready for submission
-- ✅ All 19 grading criteria met (50/50 points)
-- ✅ Created HTML interactive presentation version
-- ✅ Professional report following academic structure
-- ✅ **ALL 6 MODULES COMPLETE** with 100% quiz scores
-- ✅ 8,000+ lines of Python code
-- ✅ 40+ visualizations, 3 dashboards, 18-slide presentation
-- ✅ Published to GitHub repository
-- ✅ **100% PORTFOLIO-READY FOR EMPLOYERS!**
+- **ENTIRE CAPSTONE PROJECT COMPLETE! **
+- **Module 06 FINISHED**: Final Presentation (18-slide PDF)
+- Generated `DataAnalystPresentation.pdf` - ready for submission
+- All 19 grading criteria met (50/50 points)
+- Created HTML interactive presentation version
+- Professional report following academic structure
+- **ALL 6 MODULES COMPLETE** with 100% quiz scores
+- 8,000+ lines of Python code
+- 40+ visualizations, 3 dashboards, 18-slide presentation
+- Published to GitHub repository
+- **100% PORTFOLIO-READY FOR EMPLOYERS!**
 
 ---
 
 <div align="center">
 
-### ⭐ If you found this project helpful, please consider giving it a star!
+### If you found this project helpful, please consider giving it a star!
 
-**Built with ❤️ and lots of ☕ by Diaa**
+**Built with and lots of by Diaa**
 
 </div>

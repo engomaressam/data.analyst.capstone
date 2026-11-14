@@ -188,7 +188,7 @@ def create_current_tech_dashboard(df):
     print("Saving Current Technology Usage dashboard...")
     fig.write_html(f"{OUTPUT_DIR}dashboard_1_current_tech.html")
     fig.write_image(f"{OUTPUT_DIR}dashboard_1_current_tech.png", width=1600, height=900)
-    print("✅ Current Technology Usage dashboard saved!")
+    print("Current Technology Usage dashboard saved!")
     
     return fig
 
@@ -321,7 +321,7 @@ def create_future_tech_dashboard(df):
     print("Saving Future Technology Trends dashboard...")
     fig.write_html(f"{OUTPUT_DIR}dashboard_2_future_tech.html")
     fig.write_image(f"{OUTPUT_DIR}dashboard_2_future_tech.png", width=1600, height=900)
-    print("✅ Future Technology Trends dashboard saved!")
+    print("Future Technology Trends dashboard saved!")
     
     return fig
 
@@ -443,7 +443,7 @@ def create_demographics_dashboard(df):
     print("Saving Demographics dashboard...")
     fig.write_html(f"{OUTPUT_DIR}dashboard_3_demographics.html")
     fig.write_image(f"{OUTPUT_DIR}dashboard_3_demographics.png", width=1600, height=900)
-    print("✅ Demographics dashboard saved!")
+    print("Demographics dashboard saved!")
     
     return fig
 
@@ -460,9 +460,9 @@ if __name__ == "__main__":
     # Load data
     try:
         df = pd.read_csv(DATA_FILE)
-        print(f"\n✅ Data loaded successfully: {len(df)} records")
+        print(f"\nData loaded successfully: {len(df)} records")
     except FileNotFoundError:
-        print(f"\n❌ Error: Could not find {DATA_FILE}")
+        print(f"\nError: Could not find {DATA_FILE}")
         print("Please download the survey data first.")
         exit(1)
     
@@ -472,7 +472,7 @@ if __name__ == "__main__":
     dashboard3 = create_demographics_dashboard(df)
     
     print("\n" + "="*70)
-    print("✅ ALL DASHBOARDS CREATED SUCCESSFULLY!")
+    print("ALL DASHBOARDS CREATED SUCCESSFULLY!")
     print("="*70)
     print(f"\nOutputs saved to: {OUTPUT_DIR}")
     print("\nFiles created:")

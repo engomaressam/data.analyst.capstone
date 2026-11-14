@@ -19,18 +19,18 @@ def test_web_scraping():
     print("\n1. Downloading webpage...")
     try:
         data = requests.get(url).text
-        print("✓ Webpage downloaded successfully")
+        print("Webpage downloaded successfully")
     except Exception as e:
-        print(f"✗ Error downloading webpage: {e}")
+        print(f"Error downloading webpage: {e}")
         return False
     
     # Step 2: Create soup object
     print("\n2. Creating soup object...")
     try:
         soup = BeautifulSoup(data, 'html.parser')
-        print("✓ Soup object created successfully")
+        print("Soup object created successfully")
     except Exception as e:
-        print(f"✗ Error creating soup object: {e}")
+        print(f"Error creating soup object: {e}")
         return False
     
     # Step 3: Scrape language names and salaries
@@ -55,12 +55,12 @@ def test_web_scraping():
                     languages.append(language)
                     salaries.append(salary)
         
-        print(f"✓ Scraped {len(languages)} programming languages")
+        print(f"Scraped {len(languages)} programming languages")
         print("\nSample data:")
         for i in range(min(5, len(languages))):
             print(f"  {languages[i]}: {salaries[i]}")
     except Exception as e:
-        print(f"✗ Error scraping data: {e}")
+        print(f"Error scraping data: {e}")
         return False
     
     # Step 4: Save to CSV
@@ -71,13 +71,13 @@ def test_web_scraping():
             writer.writerow(['Language', 'Average Annual Salary'])
             for i in range(len(languages)):
                 writer.writerow([languages[i], salaries[i]])
-        print("✓ Data saved successfully to popular-languages.csv")
+        print("Data saved successfully to popular-languages.csv")
     except Exception as e:
-        print(f"✗ Error saving CSV: {e}")
+        print(f"Error saving CSV: {e}")
         return False
     
     print("\n" + "=" * 60)
-    print("✓ ALL TESTS PASSED - Web Scraping Lab Complete!")
+    print("ALL TESTS PASSED - Web Scraping Lab Complete!")
     print("=" * 60)
     return True
 
