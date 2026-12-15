@@ -296,23 +296,13 @@ This project demonstrates proficiency in:
 - Self-directed learning
 - Meeting deadlines and milestones
 
----
+## Author
 
-## Contact
-
-**Diaa** - Data Analyst
-- LinkedIn: [Your LinkedIn Profile]
-- Email: [Your Email]
-- Portfolio: [Your Portfolio Website]
-- GitHub: [@YourUsername](https://github.com/YourUsername)
-
----
+Omar Essam El Sherbiny: [website](https://omaressam.web.app) · [LinkedIn](https://www.linkedin.com/in/omar-essam-el-sherbiny-b602279b/) · [GitHub](https://github.com/engomaressam)
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details. The survey data is Stack Overflow's and keeps its own terms.
 
 ## Acknowledgments
 
@@ -320,49 +310,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Stack Overflow** - For the developer survey dataset
 - **Python Community** - For excellent data analysis libraries
 - **Jupyter Project** - For the interactive notebook platform
-
----
-
-## Project Statistics
-
-```
-Total Notebooks:      12+
-Python Scripts:       20+
-Lines of Code:        8,000+
-Visualizations:       40+
-Dashboards:           3
-Final Presentation:   18 slides (PDF + HTML)
-Data Points:          10,000+
-Modules Completed:    6/6
-Quiz Questions:       60+ (100% accuracy)
-Documentation Pages:  25+
-Output Formats:       Multiple (HTML, PNG, PDF)
-Grading Criteria:     19/19 met (Module 06)
-```
-
----
-
-## Latest Updates
-
-**October 2025**
-- **ENTIRE CAPSTONE PROJECT COMPLETE! **
-- **Module 06 FINISHED**: Final Presentation (18-slide PDF)
-- Generated `DataAnalystPresentation.pdf` - ready for submission
-- All 19 grading criteria met (50/50 points)
-- Created HTML interactive presentation version
-- Professional report following academic structure
-- **ALL 6 MODULES COMPLETE** with 100% quiz scores
-- 8,000+ lines of Python code
-- 40+ visualizations, 3 dashboards, 18-slide presentation
-- Published to GitHub repository
-- **100% PORTFOLIO-READY FOR EMPLOYERS!**
-
----
-
-<div align="center">
-
-### If you found this project helpful, please consider giving it a star!
-
-**Built with and lots of by Diaa**
-
-</div>
